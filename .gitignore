@@ -1,0 +1,54 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*token*.txt
+*.pem
+*.key
+
+# Large model weights (download checkpoints at runtime)
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+weights/
+
+# Generated data, exports and temporary notebook output
+store/
+outputs/
+output/
+plan_out/
+data/
+mine/
+pairs/
+photos/
+setd_runs/
+req_colab.txt
+*.log
+*.tmp
+*.zip
+*.glb
+*.obj
+*.mtl
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

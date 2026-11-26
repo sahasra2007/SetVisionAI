@@ -1,0 +1,189 @@
+{
+  "width": 7.5,
+  "depth": 4.8,
+  "height": 3.0,
+  "name": "victorian_parlor",
+  "room_type": "living_room",
+  "style": "victorian",
+  "wall_material": "brick_veneer",
+  "floor_material": "tile",
+  "wall_thickness": 0.12,
+  "details": true,
+  "objects": [
+    {
+      "name": "sofa",
+      "kind": "sofa",
+      "x": 1.03,
+      "y": 0.48,
+      "w": 2.0,
+      "d": 0.9,
+      "h": 0.8,
+      "z": 0.0,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "coffee table",
+      "kind": "table",
+      "x": 3.75,
+      "y": 2.4,
+      "w": 1.0,
+      "d": 0.6,
+      "h": 0.45,
+      "z": 0.0,
+      "rot": 0.0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "shelf",
+      "kind": "shelf",
+      "x": 2.63,
+      "y": 0.23,
+      "w": 1.2,
+      "d": 0.4,
+      "h": 1.9,
+      "z": 0.0,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "vase",
+      "kind": "vase",
+      "x": 3.45,
+      "y": 2.4,
+      "w": 0.14,
+      "d": 0.14,
+      "h": 0.32,
+      "z": 0.45,
+      "rot": 0.0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing",
+        "stacked"
+      ]
+    },
+    {
+      "name": "picture",
+      "kind": "picture",
+      "x": 0.48,
+      "y": 0.05,
+      "w": 0.9,
+      "d": 0.04,
+      "h": 0.65,
+      "z": 1.4,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "pendant",
+      "kind": "pendant",
+      "x": 3.75,
+      "y": 2.4,
+      "w": 0.5,
+      "d": 0.5,
+      "h": 0.7,
+      "z": 2.0,
+      "rot": 0.0,
+      "material": "fabric",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "picture 2",
+      "kind": "picture2",
+      "x": 1.33,
+      "y": 0.05,
+      "w": 0.6,
+      "d": 0.04,
+      "h": 0.8,
+      "z": 1.3,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "persian rug",
+      "kind": "rug",
+      "x": 3.75,
+      "y": 2.4,
+      "w": 3.0,
+      "d": 2.0,
+      "h": 0.02,
+      "z": 0.0,
+      "rot": 0.0,
+      "material": "fabric",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "leather armchair",
+      "kind": "armchair",
+      "x": 3.68,
+      "y": 0.43000000000000005,
+      "w": 0.8,
+      "d": 0.8,
+      "h": 0.9,
+      "z": 0.0,
+      "rot": 0,
+      "material": "leather",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "kind": "door",
+      "wall": "west",
+      "offset": 1.9,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0.0
+    },
+    {
+      "kind": "window",
+      "wall": "east",
+      "offset": 0.8,
+      "width": 1.4,
+      "height": 1.2,
+      "sill": 0.9
+    }
+  ],
+  "people": [],
+  "cameras": [],
+  "walkthrough": []
+}

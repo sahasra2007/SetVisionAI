@@ -1,0 +1,9 @@
+.venv
+__pycache__
+store
+data
+runs
+plan_out
+eval_out
+out
+*.zip

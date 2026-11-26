@@ -1,0 +1,137 @@
+{
+  "width": 6.5,
+  "depth": 5.5,
+  "height": 2.8,
+  "name": "modern_bedroom",
+  "room_type": "bedroom",
+  "style": "modern_minimal",
+  "wall_material": "brick_veneer",
+  "floor_material": "concrete_floor",
+  "wall_thickness": 0.12,
+  "details": true,
+  "objects": [
+    {
+      "name": "bed",
+      "kind": "bed",
+      "x": 3.5300000000000002,
+      "y": 0.8300000000000001,
+      "w": 2.0,
+      "d": 1.6,
+      "h": 0.5,
+      "z": 0.0,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "wardrobe",
+      "kind": "cabinet",
+      "x": 0.63,
+      "y": 0.32999999999999996,
+      "w": 1.2,
+      "d": 0.6,
+      "h": 2.0,
+      "z": 0.0,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "rug",
+      "kind": "rug",
+      "x": 3.25,
+      "y": 2.75,
+      "w": 2.2,
+      "d": 1.6,
+      "h": 0.02,
+      "z": 0.0,
+      "rot": 0.0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "picture",
+      "kind": "picture",
+      "x": 2.98,
+      "y": 0.05,
+      "w": 0.9,
+      "d": 0.04,
+      "h": 0.65,
+      "z": 1.4,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "pendant",
+      "kind": "pendant",
+      "x": 3.25,
+      "y": 2.75,
+      "w": 0.5,
+      "d": 0.5,
+      "h": 0.7,
+      "z": 2.0,
+      "rot": 0.0,
+      "material": "fabric",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    },
+    {
+      "name": "picture 2",
+      "kind": "picture2",
+      "x": 3.83,
+      "y": 0.05,
+      "w": 0.6,
+      "d": 0.04,
+      "h": 0.8,
+      "z": 1.3,
+      "rot": 0,
+      "material": "wood",
+      "acquire": "build",
+      "cost": null,
+      "tags": [
+        "dressing"
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "kind": "door",
+      "wall": "south",
+      "offset": 1.4,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0.0
+    },
+    {
+      "kind": "window",
+      "wall": "north",
+      "offset": 3.6,
+      "width": 1.4,
+      "height": 1.2,
+      "sill": 0.9
+    }
+  ],
+  "people": [],
+  "cameras": [],
+  "walkthrough": []
+}

@@ -1,0 +1,66 @@
+{
+ "noir_office.png": {
+  "title": "Detective Office",
+  "style": "noir_1940s",
+  "scene": "detective office",
+  "mood": "tense",
+  "time": "night",
+  "weather": "rain"
+ },
+ "scifi_corridor.png": {
+  "title": "Spaceship Corridor",
+  "style": "scifi_corridor",
+  "scene": "spaceship corridor",
+  "mood": "eerie",
+  "time": "night",
+  "weather": "clear"
+ },
+ "victorian_parlor.png": {
+  "title": "Victorian Parlor",
+  "style": "victorian",
+  "scene": "victorian parlor",
+  "mood": "warm",
+  "time": "dusk",
+  "weather": "clear"
+ },
+ "rustic_kitchen.png": {
+  "title": "Farmhouse Kitchen",
+  "style": "rustic",
+  "scene": "farmhouse kitchen",
+  "mood": "warm",
+  "time": "day",
+  "weather": "clear"
+ },
+ "artdeco_lounge.png": {
+  "title": "Art Deco Lounge",
+  "style": "art_deco",
+  "scene": "art deco lounge",
+  "mood": "romantic",
+  "time": "dusk",
+  "weather": "clear"
+ },
+ "brutalist_office.png": {
+  "title": "Concrete Office",
+  "style": "brutalist",
+  "scene": "concrete office",
+  "mood": "neutral",
+  "time": "day",
+  "weather": "overcast"
+ },
+ "modern_bedroom.png": {
+  "title": "Minimal Bedroom",
+  "style": "modern_minimal",
+  "scene": "minimal bedroom",
+  "mood": "warm",
+  "time": "dawn",
+  "weather": "clear"
+ },
+ "noir_bedroom.png": {
+  "title": "Hotel Bedroom",
+  "style": "noir_1940s",
+  "scene": "hotel bedroom",
+  "mood": "eerie",
+  "time": "night",
+  "weather": "rain"
+ }
+}

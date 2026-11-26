@@ -1,0 +1,5 @@
+# HTTPS in front of the app with Caddy (https://caddyserver.com). Point your domain's DNS at the server first.
+# Replace the domain, save as /etc/caddy/Caddyfile, then: sudo systemctl reload caddy
+studio.example.com {
+    reverse_proxy 127.0.0.1:7860
+}

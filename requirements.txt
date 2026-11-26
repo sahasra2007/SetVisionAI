@@ -1,0 +1,19 @@
+# core (rendering, app, evaluation)
+torch>=2.1
+torchvision
+diffusers>=0.30
+transformers>=4.40
+accelerate>=0.30
+safetensors
+opencv-python
+pillow
+numpy
+tqdm
+gradio>=4.0
+torchmetrics[image]   # FID (optional)
+# planning features (safety, budget, 3D export, shots, dressing) need only: numpy, opencv-python, pillow
+# optional
+# datasets            # scripts/get_hf_images.py: fetch training photos from Hugging Face
+# segment-anything     # click-to-segment region editing
+# fastapi uvicorn      # real-time collaboration server
+# anthropic            # LLM-based text edits (set ANTHROPIC_API_KEY)

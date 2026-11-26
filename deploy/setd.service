@@ -1,0 +1,18 @@
+# Run the app as a service on a Linux GPU server (Ubuntu with NVIDIA drivers installed).
+# Copy to /etc/systemd/system/setd.service, edit User and paths, then:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now setd && journalctl -u setd -f
+[Unit]
+Description=SetVisionAI web app
+After=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/setd_render
+Environment=SETD_AUTH=studio:change-me
+Environment=HF_HOME=/home/ubuntu/models
+ExecStart=/home/ubuntu/setd_render/.venv/bin/python app.py --host 127.0.0.1 --port 7860 --store /home/ubuntu/setd_store --preload
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
